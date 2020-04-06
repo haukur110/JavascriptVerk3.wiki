@@ -1,11 +1,11 @@
 Breytti klukkuni þannig hún telur líka daganna.<br/>
-`<!DOCTYPE html>`
-`<html lang="en">`
-`<head>`
-  `<meta charset="UTF-8">`
-  `<title>JS + CSS Clock</title>`
-`</head>`
-`<body>`
+`<!DOCTYPE html>`<br/>
+`<html lang="en">`<br/>
+`<head>`<br/>
+  `<meta charset="UTF-8">`<br/>
+  `<title>JS + CSS Clock</title>`<br/>
+`</head>`<br/>
+`<body>`<br/>
 
 
     `<div class="clock">`
@@ -18,14 +18,14 @@ Breytti klukkuni þannig hún telur líka daganna.<br/>
     `</div>`
 
 
-  `<style>`
-    `html {`
-      `background: #018DED url(https://unsplash.it/1500/1000?image=881&blur=5);`
-      `background-size: cover;`
-      `font-family: 'helvetica neue';`
-      `text-align: center;`
-      `font-size: 10px;`
-    `}`
+  `<style>`<br/>
+    `html {`<br/>
+      `background: #018DED url(https://unsplash.it/1500/1000?image=881&blur=5);`<br/>
+      `background-size: cover;`<br/>
+      `font-family: 'helvetica neue';`<br/>
+      `text-align: center;`<br/>
+      `font-size: 10px;`<br/>
+    `}`<br/>
 
     `body {`
       `margin: 0;`
@@ -68,25 +68,25 @@ Breytti klukkuni þannig hún telur líka daganna.<br/>
       `transform: rotate(90deg);`
       `transition: all 0.05s;`
       `transition-timing-function: cubic-bezier(0.1, 2.7, 0.58, 1);`
-    `}`
-`</style>`
+    `}`<br/>
+`</style>`<br/>
 
-`<script>`
-  `const secondHand = document.querySelector('.second-hand');`
-  `const minsHand = document.querySelector('.min-hand');`
-  `const hourHand = document.querySelector('.hour-hand');`
-  `const dayHand = document.querySelector('.day-hand')`
+`<script>`<br/>
+  `const secondHand = document.querySelector('.second-hand');`<br/>
+  `const minsHand = document.querySelector('.min-hand');`<br/>
+  `const hourHand = document.querySelector('.hour-hand');`<br/>
+  `const dayHand = document.querySelector('.day-hand')`<br/>
 
-  `function setDate() {`
-    `const now = new Date();`
+  `function setDate() {`<br/>
+    `const now = new Date();`<br/>
 
-    `const seconds = now.getSeconds();`
-    `const secondsDegrees = ((seconds / 60) * 360) + 90;`
-    `secondHand.style.transform = `rotate(${secondsDegrees}deg)`;`
+    `const seconds = now.getSeconds();`<br/>
+    `const secondsDegrees = ((seconds / 60) * 360) + 90;`<br/>
+    `secondHand.style.transform = `rotate(${secondsDegrees}deg)`;`<br/>
 
-    `const mins = now.getMinutes();`
-    `const minsDegrees = ((mins / 60) * 360) + 90;`
-    `minsHand.style.transform = `rotate(${minsDegrees}deg)`;`
+    `const mins = now.getMinutes();`<br/>
+    `const minsDegrees = ((mins / 60) * 360) + 90;`<br/>
+    `minsHand.style.transform = `rotate(${minsDegrees}deg)`;`<br/>
 
     `const hour = now.getHours();`
     `const hourDegrees = ((hour / 12) * 360) + 90;`
